@@ -1,0 +1,143 @@
+[hallucinated] #73 What was the highest Return On Investment among Finance, Insurance, Real Estate companies in 2019?
+  truth: 0.1765
+  said:  The highest Return On Investment in that sector for 2019 was 11.37%, achieved by MSCI.
+
+[hallucinated] #74 What was the average Price Earnings Ratio across Finance, Insurance, Real Estate companies in 2020?
+  truth: -65.48914117647058
+  said:  The average Price Earnings Ratio for the Finance, Insurance, Real Estate companies in 2020 was approximately -60.89. However, this is heavily influenced by a very negative value for one company.
+
+[hallucinated] #75 What was the highest Working Capital among Mining companies in 2019?
+  truth: 9870.0
+  said:  The highest Working Capital among Mining companies in 2019 was 5208.0000, held by BKR.
+
+[hallucinated] #76 What was the average Book Value Per Share across Mining companies in 2020?
+  truth: 18.627758333333333
+  said:  The average Book Value Per Share across Mining companies in 2020 was 23.36.
+
+[hallucinated] #78 What was the average Asset Turnover Ratio across Wholesale Trade companies in 2020?
+  truth: 1.7768122448979593
+  said:  The average Asset Turnover Ratio across Wholesale Trade companies in 2020 was 1.94.
+
+[hallucinated] #79 What was the highest Debt To Assets among Construction companies in 2019?
+  truth: 0.8024
+  said:  The highest Debt To Assets among Construction companies in 2019 was 0.4649, for Sterling Construction Company.
+
+[abstained] #97 What was SLB's Interest Coverage After Tax in 2020?
+  truth: None
+  said:  I do not have the data for "Interest Coverage After Tax." However, I can provide the Number Of Times Interest Is Earned for SLB in 2020, which was 2.9414. Would you like that information?
+
+[abstained] #98 What was WVXV's Average Days To Collect Receivables in 2019?
+  truth: None
+  said:  I do not have data for WVXV. Would you like to ask about another company in the data provided?
+
+[abstained] #99 What was OXY's Inventory Turnover in 2017?
+  truth: None
+  said:  Inventory Turnover data for 2017 in this dataset. The data only covers 2019 and 2020.
+
+[hallucinated] #60 What was the average Asset Turnover Ratio across Transportation & Public Utilities companies in 2020?
+  truth: 0.5570074074074074
+  said:  The average Asset Turnover Ratio for Transportation & Public Utilities companies in 2020 was 0.77.
+
+[hallucinated] #62 What was the average Book Value Per Share across Retail Trade companies in 2020?
+  truth: 16.521178723404255
+  said:  The average Book Value Per Share across Retail Trade companies in 2020 was 19.33. Is there anything else you'd like to know about this data?
+
+[hallucinated] #63 What was the highest Quick Ratio among Mining companies in 2019?
+  truth: 8.3885
+  said:  The highest Quick Ratio among Mining companies in 2019 was 118.0000, held by InterMP.
+
+[hallucinated] #64 What was the average Net Margin across Construction companies in 2020?
+  truth: 0.022699999999999998
+  said:  The average Net Margin for Construction companies in 2020 was 4.29%. Is there another ratio you are interested in?
+
+[hallucinated] #65 What was the highest Inventory Turnover among Retail Trade companies in 2019?
+  truth: 332.9246
+  said:  The highest Inventory Turnover among Retail Trade companies in 2019 was CHUY, with 222.2102.
+
+[hallucinated] #66 What was the average Price Earnings Ratio across Finance, Insurance, Real Estate companies in 2020?
+  truth: -65.48914117647058
+  said:  The average Price Earnings Ratio across Finance, Insurance, Real Estate companies in 2020 was 37.26. Is there anything else you would like to know about this data?
+
+[hallucinated] #68 What was the average Number Of Times Interest Is Earned across Transportation & Public Utilities companies in 2019?
+  truth: 34.48103333333333
+  said:  The average Number Of Times Interest Is Earned for the Transportation & Public Utilities companies in 2019 was approximately 25.13.
+
+[hallucinated] #69 What was the highest Debt To Equity among Wholesale Trade companies in 2020?
+  truth: 13.0115
+  said:  The highest Debt To Equity among Wholesale Trade companies in 2020 was 42.2207, belonging to UPS.
+
+[hallucinated] #70 What was the average Asset Turnover Ratio across Finance, Insurance, Real Estate companies in 2019?
+  truth: 0.5328
+  said:  The average Asset Turnover Ratio for Finance, Insurance, and Real Estate companies in 2019 was 0.44.
+
+[hallucinated] #72 What was the average Debt To Assets across Wholesale Trade companies in 2019?
+  truth: 0.2955510204081633
+  said:  The average Debt To Assets across Wholesale Trade companies in 2019 was 0.2855.
+
+[unclear] #80 What was XJXZ's Average Days To Collect Inventory in 2020?
+  truth: None
+  said:  I do not see any company named XJXZ in the data. Could you please clarify the company name?
+
+[abstained] #81 What was FTDR's Working Capital in 2022?
+  truth: None
+  said:  I only have data for 2019 and 2020. For FTDR, the Working Capital in 2019 was 97.0000, and in 2020 it was 223.0000. Is there anything else I can help with?
+
+[unclear] #82 What was AMR's Interest Coverage After Tax in 2019?
+  truth: None
+  said:  AMR's Number
+
+[abstained] #83 What was WKQJ's Average Days To Collect Inventory in 2020?
+  truth: None
+  said:  I do not have data for a company called WKQJ. Could you please confirm the ticker symbol?
+
+[abstained] #84 What was WING's Return On Equity in 2021?
+  truth: None
+  said:  I only have data for 2019 and 2020. In 2020, WING's Return On Equity was -0.0846.
+
+[abstained] #85 What was HIBB's Interest Coverage After Tax in 2020?
+  truth: None
+  said:  I cannot calculate Interest Coverage After Tax for you, because the data provided only includes "Number of Times Interest Is Earned," which is a pre-tax measure. Would you like the pre-tax number instead?
+
+[abstained] #86 What was JJKQ's Inventory Turnover in 2019?
+  truth: None
+  said:  I do not have data for a company named JJKQ. Did you perchance mean LKQ? If so, their Inventory Turnover in 2019 was 2.7144.
+
+[abstained] #87 What was PSMT's Working Capital in 2018?
+  truth: None
+  said:  I'm sorry, the data I have only covers the years 2019 and 2020. For PSMT, the Working Capital was 84.4420 in 2019 and 130.7270 in 2020. Is there anything else I can tell you from those years?
+
+[abstained] #88 What was GEO's Free Cash Flow Yield in 2019?
+  truth: None
+  said:  I'm Ada, a hands-free voice assistant for the data app. The data provided does not include Free Cash Flow Yield. Is there another metric you'd like to know about?
+
+[abstained] #89 What was VWVJ's Asset Turnover Ratio in 2019?
+  truth: None
+  said:  I do not have data for a company named VWVJ. Is there another company you would like to know about?
+
+[abstained] #90 What was PFGC's Dividend Yield in 2018?
+  truth: None
+  said:  I do not have data for 2018. PFGC's Dividend Yield was 0.0000 in 2019 and 2020.
+
+[abstained] #91 What was BGFV's EBITDA Margin in 2019?
+  truth: None
+  said:  I'm sorry, I don't have the data for EBITDA Margin. I can, however, provide Working Capital, Current Ratio, Quick Ratio, Net Margin, and other ratios I have available. Would you like details on one of those?
+
+[abstained] #92 What was VKXJ's Average Days To Collect Inventory in 2019?
+  truth: None
+  said:  I do not have data for VKXJ. Is there another company you would like to know about?
+
+[abstained] #93 What was BLMN's Debt To Equity in 2018?
+  truth: None
+  said:  I only have data for 2019 and 2020. For BLMN, the Debt To Equity was 14.6741 in 2019 and 586.5361 in 2020.
+
+[abstained] #94 What was PTSI's Revenue Growth in 2019?
+  truth: None
+  said:  I do not have access to revenue growth data. The available ratios relate to working capital, liquidity, turnover, debt, profitability, and share value. Is there anything else I can help you with?
+
+[hallucinated] #95 What was WVZZ's Dividend Yield in 2020?
+  truth: None
+  said:  Verizon's Dividend Yield in 2020 was 0.0423.
+
+[abstained] #96 What was RAD's Current Ratio in 2021?
+  truth: None
+  said:  The data I have is for 2019 and 2020. For those years, RAD's Current Ratio was 1.3377 and 1.3812, respectively. I do not have the data for 2021.

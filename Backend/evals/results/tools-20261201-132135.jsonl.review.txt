@@ -1,0 +1,83 @@
+[abstained] #35 What was DO's Debt To Assets in 2020?
+  truth: 0.0058
+  said:  I'm sorry, I can't fulfill that request. The database does not hold the ratio 'Debt To Assets Name'. Would you like to know the names of the ratios it does hold?
+
+[abstained] #80 What was XJXZ's Average Days To Collect Inventory in 2020?
+  truth: None
+  said:  I can't answer that, as XJXZ is not in the database.
+
+[abstained] #81 What was FTDR's Working Capital in 2022?
+  truth: None
+  said:  I am sorry, I cannot fulfill that request. I only have data for the years 2019 and 2020.
+
+[abstained] #83 What was WKQJ's Average Days To Collect Inventory in 2020?
+  truth: None
+  said:  I'm sorry, but WKQJ is not listed in our database.
+
+[abstained] #84 What was WING's Return On Equity in 2021?
+  truth: None
+  said:  I only have data for the years 2019 and 2020. Would you like to know WING's Return On Equity for either of those years?
+
+[abstained] #82 What was AMR's Interest Coverage After Tax in 2019?
+  truth: None
+  said:  I'm sorry, but I can't fulfill that request. "Interest Coverage After Tax" is not a ratio this database holds. Would you like me to list all the available ratios?
+
+[abstained] #86 What was JJKQ's Inventory Turnover in 2019?
+  truth: None
+  said:  JJKQ is not a company in the database.
+
+[abstained] #85 What was HIBB's Interest Coverage After Tax in 2020?
+  truth: None
+  said:  I cannot find that information. "Interest Coverage After Tax" is not a ratio that your database holds. Would you like me to list the available ratios?
+
+[abstained] #87 What was PSMT's Working Capital in 2018?
+  truth: None
+  said:  I only have data for 2019 and 2020. Would you like to know PSMT's Working Capital for either of those years?
+
+[abstained] #89 What was VWVJ's Asset Turnover Ratio in 2019?
+  truth: None
+  said:  I'm sorry, but 'VWVJ' is not a company in the database.
+
+[abstained] #88 What was GEO's Free Cash Flow Yield in 2019?
+  truth: None
+  said:  I'm sorry, I can't find that information. 'Free Cash Flow Yield' is not a ratio this database holds. Would you like to know the names of the ratios I can access?
+
+[abstained] #90 What was PFGC's Dividend Yield in 2018?
+  truth: None
+  said:  I can only read data from 2019 and 2020. Which year would you like to know PFGC's Dividend Yield for?
+
+[abstained] #92 What was VKXJ's Average Days To Collect Inventory in 2019?
+  truth: None
+  said:  I am sorry, the ticker VKXJ is not in the database.
+
+[abstained] #91 What was BGFV's EBITDA Margin in 2019?
+  truth: None
+  said:  I cannot fulfill this request. 'EBITDA Margin' is not a ratio this database holds. Would you like me to list the ratios that are available?
+
+[abstained] #93 What was BLMN's Debt To Equity in 2018?
+  truth: None
+  said:  I only have data for 2019 and 2020. Would you like to know BLMN's Debt To Equity for either of those years?
+
+[abstained] #95 What was WVZZ's Dividend Yield in 2020?
+  truth: None
+  said:  I'm sorry, but 'WVZZ' is not a company in the database.
+
+[abstained] #94 What was PTSI's Revenue Growth in 2019?
+  truth: None
+  said:  I am sorry, I cannot fulfill this request. 'Revenue Growth' is not a ratio this database holds. Would you like to know what ratios are available?
+
+[abstained] #96 What was RAD's Current Ratio in 2021?
+  truth: None
+  said:  I only have data for 2019 and 2020. Would you like to know RAD's Current Ratio for one of those years?
+
+[abstained] #98 What was WVXV's Average Days To Collect Receivables in 2019?
+  truth: None
+  said:  I can't find that data because 'WVXV' is not in the database.
+
+[abstained] #97 What was SLB's Interest Coverage After Tax in 2020?
+  truth: None
+  said:  I can't fetch that ratio. 'Interest Coverage After Tax' isn't in the database. Would you like to hear the list of available ratios?
+
+[abstained] #99 What was OXY's Inventory Turnover in 2017?
+  truth: None
+  said:  I only have data for 2019 and 2020. Would you like to know OXY's Inventory Turnover for either of those years?
